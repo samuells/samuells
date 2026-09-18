@@ -1,17 +1,20 @@
 # Hey, I'm Samuel
 
-Started coding in Pascal at 12. Built frontends in Basel. Joined [Storyblok](https://www.storyblok.com/) as employee #1.
-Scaled product, developer experience, and solutions engineering for 6.5 years. Now building AI things again.
+Chief Product Officer and founding partner at [Reecorder Labs](https://reecorder.com) — building AI things again, from zero.
+Before that: started coding in Pascal at 12, built frontends in Basel, joined [Storyblok](https://www.storyblok.com/) as
+employee #1 and scaled product, developer experience, and solutions engineering for 6.5 years.
 
 This is where I prototype — AI products, AI processes and workflows, websites, and whatever I'm curious about.
 Mostly ugly, always functional & fun.
 
 🔭 **I'm currently working on**
+- [Reecorder Labs](https://reecorder.com) as Chief Product Officer & founding partner — building the product from zero
 - My portfolio website [samuelsnopko.com](https://samuelsnopko.com) with Astro, Tailwind, PostCSS stack using Claude Design/Code/Cowork and Cursor
 - Advising & building with [Nonverbia](https://nonverbia.com) & [Clayhog](https://www.clayhog.com/) — advisor turning hands-on builder
 - Prototypes around AI adoption — the part where users actually use the thing
 
 🌱 **I'm currently learning**
+- The AI-native software development life cycle — how planning, building, reviewing, and shipping change when agents do the work
 - Back to the coding roots with Cursor & Claude Code
 - New product evaluation & prioritisation ways with AI
 - How to bridge marketing and PLG with product-first approach
